@@ -1,0 +1,7 @@
+{
+  "name": "a-frame-poc",
+  "version": "1.0.0",
+  "dependencies": {
+    "aframe-watcher": "^1.4.0"
+  }
+}

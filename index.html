@@ -1,0 +1,178 @@
+<html>
+<head>
+    <script src="https://aframe.io/releases/1.3.0/aframe.min.js"></script>
+    <script src="https://unpkg.com/aframe-animation-component@5.1.2/dist/aframe-animation-component.min.js"></script>
+    <script src="https://unpkg.com/aframe-environment-component/dist/aframe-environment-component.min.js"></script>
+</head>
+<body>
+<!--
+<a-scene inspector="" keyboard-shortcuts="" screenshot="" vr-mode-ui="" device-orientation-permission-ui="">
+  <a-box position="-1 0.5 -3" rotation="0 45 0" color="#4CC3D9" material="" geometry="" visible="false"></a-box>
+  <a-sphere position="0 1.25 -5" radius="1.25" color="#EF2D5E" material="" geometry="" visible="false"></a-sphere>
+
+  <a-plane position="0.09826 0 -4.04791" rotation="-90 0 0" width="4" height="4" color="#7BC8A4" material="" geometry=""></a-plane>
+  <a-sky color="#ECECEC" material="" geometry=""></a-sky>
+
+  <a-assets>
+    <a-asset-item id="Cube" src="includes/Temple.glb"></a-asset-item>
+  </a-assets>
+
+  <a-entity id="#Cube" gltf-model="includes/Temple.glb" scale="0.5 0.5 0.5" position="8.72934 -0.19412 -2.79646" visible="" shadow="cast: false"></a-entity>
+  <div class="a-loader-title" style="display: none;"></div></a-scene>-->
+
+<!--
+<a-scene inspector="" keyboard-shortcuts="" screenshot="" vr-mode-ui="" device-orientation-permission-ui="">
+    <a-assets>
+        <a-asset-item id="Cube" src="includes/Temple.glb"></a-asset-item>
+        <a-asset-item id="Globe" src="includes/Globe2.glb"></a-asset-item>
+        <a-asset-item id="WorldMap" src="includes/WorldMap1.glb"></a-asset-item>
+        <a-asset-item id="RiverMap" src="includes/WasteLand3.fbx"></a-asset-item>
+        <img id="groundTexture" src="https://cdn.aframe.io/a-painter/images/floor.jpg" crossorigin="anonymous">
+    </a-assets>
+
+    <a-camera camera="" position="-20.932634294856207 1.6 -1.4517365480055986"
+              rotation="9.511099399171687 -98.20496608542317 0" look-controls="" wasd-controls=""
+              data-aframe-inspector-original-camera="">
+        <a-cursor material="" raycaster="" cursor="" geometry=""></a-cursor>
+    </a-camera>
+
+    <a-entity id="scene1" visible="true">
+        <a-entity geometry="" material="color: black"
+                  animation__color="property: components.material.material.color; type: color; dir: alternate; easing: easeInSine; loop: true; to: #FFF">
+        </a-entity>
+        <a-box position="-1 0.5 -3" rotation="0 45 0" color="#4CC3D9" material="" geometry="" visible="false"></a-box>
+        <a-sphere position="0 1.25 -5" radius="1.25" color="#EF2D5E" material="" geometry="" visible="false"></a-sphere>
+
+        <a-light type="ambient" color="#445451" light="color: #ffffff; angle: 60.01"></a-light>
+        <a-light id="Spotlight" type="point" intensity="2" position="2 13.40317 -24.92782" light=""></a-light>
+
+        <a-plane repeat="1 1" scale="7.986 7.986 0.5" position="1.147 -0.022 0.444" rotation="-90 0 0" width="4"
+                 height="4"
+                 color="#fffff" geometry="" material="color: #747272; shader: msdf"></a-plane>
+        <a-sky color="#fcfcfc" material="color: #ffffff; src: includes/space.png" geometry=""></a-sky>
+        <a-entity id="#WorldMap" gltf-model="includes/WorldMap1.glb" scale="" position="-9.00289 7.05631 -14.30205"
+                  rotation="0 90 0" visible="" shadow="cast: false">
+        </a-entity>
+        <a-entity id="#Cube" gltf-model="includes/Temple.glb" scale="0.5 0.5 0.5" position="-18.69489 -0.79859 -2.79646"
+                  visible="" shadow="cast: false">
+        </a-entity>
+        <a-entity geometry="primitive: torusKnot" material="blending: none; color: #bd3232; metalness: 0.3"
+                  position="-12.21221 3.2285 5.004"></a-entity>
+
+        <a-entity geometry="primitive: circle" scale="0.3 0.3 0.3" material="color: #ff0000" id="BangladeshButton"
+                  position="1.804 10.73561 -13.01127"></a-entity>
+    </a-entity>
+
+    <a-entity id="scene2" visible="false">
+
+        <a-entity animation="property: rotation; to: 0 360 0; loop: NaN; dur: 10000; easing: easeInOutCubic" id="#Globe"
+                  gltf-model="includes/Globe2.glb" scale="2 2 2" position="-5.07659 12.06742 22.34802" visible=""
+                  shadow="cast: false">
+        </a-entity>
+
+
+        <a-entity id="#RiverMap" gltf-model="#RiverMap" scale="0.5 0.5 0.5" position="-18.69489 -0.79859 -2.79646"
+                  visible="" shadow="cast: false">
+        </a-entity>
+        <a-light type="ambient" color="#445451" light="color: #ffffff; angle: 60.01"></a-light>
+    </a-entity>
+
+</a-scene>
+-->
+
+<a-scene inspector="" keyboard-shortcuts="" screenshot="" vr-mode-ui="" device-orientation-permission-ui="">
+    <a-assets>
+        <a-asset-item id="Cube" src="includes/Temple.glb"></a-asset-item>
+        <a-asset-item id="Globe" src="includes/Globe2.glb"></a-asset-item>
+        <a-asset-item id="WorldMap" src="includes/WorldMap1.glb"></a-asset-item>
+        <a-asset-item id="RiverMap" src="includes/WasteLand3.fbx"></a-asset-item>
+        <img id="groundTexture" src="https://cdn.aframe.io/a-painter/images/floor.jpg" crossorigin="anonymous">
+        <img id="hardwood2_diffuse" src="https://aframe.io/sample-assets/assets/images/wood/hardwood2_diffuse.jpg" crossorigin="anonymous"><img id="brick_diffuse" src="https://aframe.io/sample-assets/assets/images/bricks/brick_diffuse.jpg" crossorigin="anonymous"></a-assets>
+
+    <!-- camera with the cursor component -->
+    <a-camera look-controls="true" camera="" position="5.77013536854314 1.6 6.7678440441438505" rotation="" look-controls="" wasd-controls="" data-aframe-inspector-original-camera="">
+        <a-cursor material="" raycaster="" cursor="" geometry=""></a-cursor>
+    </a-camera>
+
+    <a-entity id="scene1" visible="">
+        <a-entity environment="preset: starry; dressingAmount: 700"></a-entity>
+        <!-- floor -->
+        <!--
+        <a-plane repeat="1 1" scale="4.356 3.981 0.5" position="0.002 0 0.444" rotation="-90 0 0" width="4" height="4" color="#fffff" geometry="" material="color: #412a2a"></a-plane>
+        <a-entity geometry="primitive: plane" rotation="-90 0 0" position="17.49423 0 0.95312" scale="18 6 1" material="color: #412a2a"></a-entity>
+        <a-entity geometry="primitive: plane" rotation="-90 0 0" position="23.38203 0 18.64757" scale="6.22654 29.63013 1" material="color: #412a2a"></a-entity>
+        -->
+
+        <!-- animation tests -->
+        <a-cylinder color="#F55" radius="0.1" position="32.000 4 0.000" scale="3 3 3"
+                    animation="property: components.material.material.color; type: color; dir: alternate; dur: 1000;
+                           easing: easeInSine; loop: true; to: #5F5"
+                    animation__scale="property: scale; dir: alternate; dur: 1000;
+                           easing: easeInSine; loop: true; to: 3 1 3"
+                    animation__yoyo="property: position; dir: alternate; dur: 1000;
+                                 easing: easeInSine; loop: true; to: 32.000 1 0.000">
+        </a-cylinder>
+        <a-entity geometry="" material="color: black" animation__color="property: components.material.material.color; type: color; dir: alternate; easing: easeInSine; loop: true; to: #FFF" scale="4 4 4" position="32 3.71683 8.000">
+        </a-entity>
+        <a-entity animation="property: rotation; to: 0 360 0; loop: true; dur: 10000; easing: easeInOutCubic" id="#Globe" gltf-model="includes/Globe2.glb" scale="1.5 1.5 1.5" position="33.02132 4.69857 -10.000" visible="" shadow="cast: false">
+        </a-entity>
+        <a-box position="-1 0.5 -3" rotation="0 45 0" color="#4CC3D9"
+               event-set__enter="_event: mouseenter; color: #8FF7FF"
+               event-set__leave="_event: mouseleave; color: #4CC3D9"></a-box>
+
+        <!-- skybox and lightning -->
+        <a-light type="ambient" color="#445451" light="color: #ffffff; angle: 60.01"></a-light>
+        <a-light id="Spotlight" type="point" intensity="2" position="-18.41813 13.40317 0.05592" light=""></a-light>
+        <a-sky color="#fcfcfc" material="color: #ffffff; src: includes/space.png" geometry=""></a-sky>
+
+        <!-- world map -->
+        <a-entity onclick="loadScene('scene2')" geometry="primitive: cylinder" scale="0.1 0.1 0.1" material="color: #ff0000" id="BangladeshButton" position="-7.76909 5.26986 -0.81146" rotation="80 -180 90"></a-entity>
+        <a-entity id="#WorldMap" gltf-model="includes/WorldMap1.glb" scale="0.5 0.5 0.5" position="-8.41348 3.40445 4.60692" rotation="0 -180 0" visible="" shadow="cast: false">
+        </a-entity>
+
+        <!-- text -->
+        <a-entity id="text-rotation" text__animations="align: center; value: Rotation; width: 20" rotation="0 -90 0" position="29.000 0.8 -10.000"></a-entity>
+        <a-entity id="text-shape" text__animations="align: center; value: Shape; width: 20" rotation="0 -90 0" position="29.000 0.8 0.000"></a-entity>
+        <a-entity id="text-color" text__animations="align: center; value: Color; width: 20" rotation="0 -90 0" position="29.000 0.8 8.000"></a-entity>
+
+        <a-entity id="text-animations" text__animations="align: center; value: Animations; width: 50" rotation="0 -90 0" position="14.43025 8.46413 0.22"></a-entity>
+        <a-entity id="text-worldmap" text__animations="align: center; value: World map; width: 50" rotation="0 90 0" position="-7.86313 8.46413 0.22174"></a-entity>
+
+        <a-entity id="text-bangladesh-description" visible="false" text__animations="align: center; value: Bangladesh factory; width: 5; color: #000000" rotation="0 90 0" position="-7.71392 5.63148 -0.79274"></a-entity>
+    </a-entity>
+
+    <a-entity id="scene2" visible="false">
+        <a-entity environment="preset: forest; dressingAmount: 700"></a-entity>
+        <a-entity geometry="" material="color: #312f2f" scale="0.5 2.14253 0.5" position="0 0 0"></a-entity>
+        <a-entity onclick="loadScene('scene1')" geometry="primitive: sphere" scale="0.2 0.2 0.2" position="0 1.023 0" material="color: #a80000" id="BackButton"></a-entity>
+        <!--
+        <a-entity id="#Cube" gltf-model="includes/Temple.glb" scale="0.5 0.5 0.5" position="-18.69489 -0.79859 -2.79646" visible="" shadow="cast: false">
+        </a-entity>
+        <a-entity id="#RiverMap" gltf-model="includes/DirtyRiver1.glb" scale="0.5 0.5 0.5" position="-18.69489 -0.79859 -2.79646" visible="" shadow="cast: false">
+        </a-entity>
+        -->
+        <a-light type="ambient" color="#445451" light="color: #ffffff; angle: 60.01"></a-light>
+    </a-entity>
+</a-scene>
+
+<script>
+    let buttonBanladesh = document.getElementById('BangladeshButton');
+    let bangladeshText = document.getElementById('text-bangladesh-description');
+    buttonBanladesh.addEventListener('mouseenter', function () {
+        bangladeshText.setAttribute('visible', 'true');
+    });
+    buttonBanladesh.addEventListener('mouseleave', function () {
+        bangladeshText.setAttribute('visible', 'false');
+    });
+
+    function loadScene(scene) {
+        document.getElementById('scene1').setAttribute('visible', 'false');
+        document.getElementById('scene2').setAttribute('visible', 'false');
+
+        let selectedScene = document.getElementById(scene);
+        selectedScene.setAttribute('visible', 'true');
+    }
+
+</script>
+</body>
+</html>
